@@ -1,0 +1,55 @@
+{
+  "name": "@statewalker/apps-umbrella",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal parent that checks out and builds the StateWalker chat + wiki apps (from statewalker/sandclaw) and their dependency repos.",
+  "author": "Mikhail Kotelnikov <mikhail.kotelnikov@gmail.com>",
+  "license": "MIT",
+  "packageManager": "pnpm@10.16.1",
+  "scripts": {
+    "preinstall": "npx tsx scripts/init.ts",
+    "repo:init": "npx tsx scripts/init.ts",
+    "repo:checkout": "npx tsx scripts/checkout.ts",
+    "build": "turbo build --filter=!*-monorepo",
+    "dev": "turbo dev --concurrency 20 --filter=!*-monorepo",
+    "test": "turbo test --filter=!*-monorepo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "tsx": "^4.21.0",
+    "turbo": "^2.9.6",
+    "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@statewalker/ai-agent.core": "workspace:*",
+      "@statewalker/ai-local-models.browser": "workspace:*",
+      "@statewalker/backbone.core": "workspace:*",
+      "@statewalker/backbone.node": "workspace:*",
+      "@statewalker/backbone.browser": "workspace:*",
+      "@statewalker/content-blocks": "workspace:*",
+      "@statewalker/content-cli": "workspace:*",
+      "@statewalker/content-extractors": "workspace:*",
+      "@statewalker/content-pipeline": "workspace:*",
+      "@statewalker/shared-ids": "workspace:*",
+      "@statewalker/indexer-api": "workspace:*",
+      "@statewalker/indexer-chunker": "workspace:*",
+      "@statewalker/indexer-duckdb": "workspace:*",
+      "@statewalker/indexer-mem": "workspace:*",
+      "@statewalker/indexer-mem-flexsearch": "workspace:*",
+      "@statewalker/indexer-mem-minisearch": "workspace:*",
+      "@statewalker/indexer-pglite": "workspace:*",
+      "@statewalker/indexer-tests": "workspace:*",
+      "@statewalker/shared-adapters": "workspace:*",
+      "@statewalker/shared-baseclass": "workspace:*",
+      "@statewalker/shared-generators": "workspace:*",
+      "@statewalker/shared-commands": "workspace:*",
+      "@statewalker/shared-logger": "workspace:*",
+      "@statewalker/shared-logger-pino": "workspace:*",
+      "@statewalker/shared-registry": "workspace:*",
+      "@statewalker/workspace.core": "workspace:*",
+      "@statewalker/wiki.core": "workspace:*"
+    }
+  }
+}
