@@ -253,14 +253,10 @@ overrides:
   '@statewalker/backbone.core': workspace:*
   '@statewalker/backbone.node': workspace:*
   '@statewalker/backbone.browser': workspace:*
-  '@statewalker/content-blocks': workspace:*
-  '@statewalker/content-cli': workspace:*
   '@statewalker/content-extractors': workspace:*
-  '@statewalker/content-pipeline': workspace:*
   '@statewalker/shared-ids': workspace:*
   '@statewalker/indexer-api': workspace:*
   '@statewalker/indexer-chunker': workspace:*
-  '@statewalker/indexer-duckdb': workspace:*
   '@statewalker/indexer-mem': workspace:*
   '@statewalker/indexer-mem-flexsearch': workspace:*
   '@statewalker/indexer-mem-minisearch': workspace:*
