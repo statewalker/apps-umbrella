@@ -1,8 +1,8 @@
 {
   "workspaces/sandclaw": "https://github.com/statewalker/sandclaw.git#c229f3555947294c57b37b8a4952a8b40d6b54fd",
   "workspaces/statewalker-shared": "https://github.com/statewalker/statewalker-shared.git#a10d9c30212ce36091c00e13dcdccf1ea09cebbc",
-  "workspaces/statewalker-workbench": "https://github.com/statewalker/statewalker-workbench.git#43645c9f06b225a89e6e196fdd6eeacc5b5a52f3",
+  "workspaces/statewalker-workbench": "https://github.com/statewalker/statewalker-workbench.git#97260c98585e131b66ec01b11e982452dc8f75dd",
   "workspaces/statewalker-indexer": "https://github.com/statewalker/statewalker-indexer.git#0505b5ad53f433e03d71b59ac1b91b3d40fd419b",
   "workspaces/statewalker-content": "https://github.com/statewalker/statewalker-content.git#43ec30020d8d0fd60046c8e5bc955f1f0f2fd842",
-  "workspaces/webrun-files": "https://github.com/statewalker/webrun-files.git#6126991983e4c749abb28abc09c546f06e6afc5c"
+  "workspaces/webrun-files": "https://github.com/statewalker/webrun-files.git#45a220f5c8e23cccae68ea6b382657af835afdf6"
 }
